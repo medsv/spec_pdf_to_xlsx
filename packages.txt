@@ -1,0 +1,5 @@
+# Системные пакеты apt для Streamlit Community Cloud:
+# Tesseract OCR и русский язык для резервного OCR-режима
+# (страница «🔬 OCR распознавание PDF»).
+tesseract-ocr
+tesseract-ocr-rus
